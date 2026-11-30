@@ -48,17 +48,32 @@ Official native Dookanwale Android app binaries.
 
 ## 🖥️ Synergy (Windows x64 Portable)
 
-Custom-built **Synergy** (`1.20.4-dev+42ae7e5f4`) keyboard & mouse sharing application for Windows (x64) with **Peer-to-Peer (Lan Mouse) mode**, **Reset** connection button, and Windows event loop cross-session fixes.
+Custom-built **Synergy** (`1.20.4-dev`) keyboard & mouse sharing application for Windows (x64) with the **Reset** connection button and Windows event loop cross-session fixes.
 
 ### Download Latest Version
 
-- **Latest Version**: `v1.20.4-dev (42ae7e5f4)`
+- **Latest Version**: `v1.20.4-dev`
 - **Direct Download Link**: [Download synergy-windows-x64.zip](https://github.com/jerrykgm/apps/raw/main/synergy-windows-x64.zip)
 
 ### How to Run (Windows)
 1. Download and extract `synergy-windows-x64.zip` into a folder.
 2. Double-click `synergy.exe` to launch the app.
-3. Choose **Server** (share this PC's keyboard & mouse) or **Client**, or switch to **Peer-to-Peer (Lan Mouse)** mode in Settings.
+3. Choose **Server** (share this PC's keyboard & mouse) or **Client**.
+
+---
+
+## 🖱️ Lan Mouse (Windows x64 Portable)
+
+Standalone **Lan Mouse** peer-to-peer (bidirectional) mouse & keyboard sharing app for Windows, macOS, and Linux over UDP port `4242` with DTLS encryption.
+
+### Download Latest Version
+
+- **Direct Download Link**: [Download lan-mouse-windows-x86_64.zip](https://github.com/jerrykgm/apps/raw/main/lan-mouse-windows-x86_64.zip)
+
+### How to Run (Windows)
+1. Download and extract `lan-mouse-windows-x86_64.zip` into a folder.
+2. Run `lan-mouse.exe` to open the GTK UI (or `lan-mouse.exe daemon`).
+3. Allow UDP port `4242` in Windows Firewall, add the remote peer's IP/hostname and screen side, and authorize incoming fingerprints on both devices.
 
 ---
 
