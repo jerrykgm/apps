@@ -62,18 +62,19 @@ Custom-built **Synergy** (`1.20.4-dev`) keyboard & mouse sharing application for
 
 ---
 
-## 🖱️ Lan Mouse (Windows x64 Portable)
+## 🖱️ Lan Mouse (Windows & macOS Portable — with Auto-Discovery)
 
-Standalone **Lan Mouse** peer-to-peer (bidirectional) mouse & keyboard sharing app for Windows, macOS, and Linux over UDP port `4242` with DTLS encryption.
+Custom-built **Lan Mouse** peer-to-peer (bidirectional) mouse & keyboard sharing app with **automatic LAN peer discovery** (UDP port `4243`), **auto IP refresh**, and **1-click Left/Right connect** (with automatic DTLS fingerprint authorization).
 
 ### Download Latest Version
 
-- **Direct Download Link**: [Download lan-mouse-windows-x86_64.zip](https://github.com/jerrykgm/apps/raw/main/lan-mouse-windows-x86_64.zip)
+- **Windows (x64)**: [Download lan-mouse-windows-x86_64.zip](https://github.com/jerrykgm/apps/raw/main/lan-mouse-windows-x86_64.zip)
+- **macOS (Apple Silicon / ARM64)**: [Download lan-mouse-macos-arm64.zip](https://github.com/jerrykgm/apps/raw/main/lan-mouse-macos-arm64.zip)
 
-### How to Run (Windows)
-1. Download and extract `lan-mouse-windows-x86_64.zip` into a folder.
-2. Run `lan-mouse.exe` to open the GTK UI (or `lan-mouse.exe daemon`).
-3. Allow UDP port `4242` in Windows Firewall, add the remote peer's IP/hostname and screen side, and authorize incoming fingerprints on both devices.
+### How to Run
+1. **Windows:** Extract `lan-mouse-windows-x86_64.zip`, allow UDP ports `4242` and `4243` in Windows Firewall, and run `lan-mouse.exe`.
+2. **macOS:** Extract `lan-mouse-macos-arm64.zip`, move `Lan Mouse.app` to Applications, and grant **Accessibility** + **Input Monitoring** permissions.
+3. Open **Lan Mouse** on both computers on the same LAN — peers appear automatically under **Discovered on LAN**. Click **Left** or **Right** to authorize and connect in one click.
 
 ---
 
