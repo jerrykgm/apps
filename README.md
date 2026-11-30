@@ -46,7 +46,23 @@ Official native Dookanwale Android app binaries.
 
 ---
 
-## 📲 How to Install
+## 🖥️ Synergy (Windows x64 Portable)
+
+Custom-built **Synergy** (`1.20.4-dev+42ae7e5f4`) keyboard & mouse sharing application for Windows (x64) with **Peer-to-Peer (Lan Mouse) mode**, **Reset** connection button, and Windows event loop cross-session fixes.
+
+### Download Latest Version
+
+- **Latest Version**: `v1.20.4-dev (42ae7e5f4)`
+- **Direct Download Link**: [Download synergy-windows-x64.zip](https://github.com/jerrykgm/apps/raw/main/synergy-windows-x64.zip)
+
+### How to Run (Windows)
+1. Download and extract `synergy-windows-x64.zip` into a folder.
+2. Double-click `synergy.exe` to launch the app.
+3. Choose **Server** (share this PC's keyboard & mouse) or **Client**, or switch to **Peer-to-Peer (Lan Mouse)** mode in Settings.
+
+---
+
+## 📲 How to Install (Android APKs)
 
 1. Tap on the direct download link on your Android device.
 2. Once downloaded, tap the file in your notifications or File Manager.
