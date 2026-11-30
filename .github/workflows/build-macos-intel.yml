@@ -32,7 +32,6 @@ jobs:
         RES="$APP/Contents/Resources"
         mkdir -p "$MACOS" "$RES"
         cp target/release/lan-mouse "$MACOS/lan-mouse"
-        scripts/copy-macos-dylib.sh "$MACOS/lan-mouse"
         cat > "$APP/Contents/Info.plist" << 'PLIST'
         <?xml version="1.0" encoding="UTF-8"?>
         <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -53,6 +52,7 @@ jobs:
         # Make icns
         bash scripts/makeicns.sh || true
         [ -f res/lan-mouse.icns ] && cp res/lan-mouse.icns "$RES/lan-mouse.icns" || true
+        scripts/copy-macos-dylib.sh "$MACOS/lan-mouse"
 
     - name: Zip bundle
       run: |
