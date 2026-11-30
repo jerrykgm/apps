@@ -1,0 +1,63 @@
+name: "Build macOS Intel"
+
+on:
+  workflow_dispatch:
+
+jobs:
+  macos-intel:
+    runs-on: macos-15-intel
+    steps:
+    - name: Checkout lan-mouse-auto source
+      uses: actions/checkout@v4
+      with:
+        repository: ithiyacloud2/lan-mouse-auto
+        ref: main
+
+    - name: Install dependencies
+      run: |
+        brew install --cask inkscape
+        brew install gtk4 libadwaita imagemagick librsvg
+
+    - name: Build release
+      run: |
+        cargo build --release
+
+    - name: Copy dylibs & bundle manually
+      run: |
+        APP="target/release/bundle/osx/Lan Mouse.app"
+        MACOS="$APP/Contents/MacOS"
+        RES="$APP/Contents/Resources"
+        mkdir -p "$MACOS" "$RES"
+        cp target/release/lan-mouse "$MACOS/lan-mouse"
+        scripts/copy-macos-dylib.sh "$MACOS/lan-mouse"
+        cat > "$APP/Contents/Info.plist" << 'PLIST'
+        <?xml version="1.0" encoding="UTF-8"?>
+        <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+        <plist version="1.0">
+        <dict>
+          <key>CFBundleName</key><string>Lan Mouse</string>
+          <key>CFBundleDisplayName</key><string>Lan Mouse</string>
+          <key>CFBundleIdentifier</key><string>de.feschber.LanMouse</string>
+          <key>CFBundleVersion</key><string>0.9.0</string>
+          <key>CFBundleShortVersionString</key><string>0.9.0</string>
+          <key>CFBundleExecutable</key><string>lan-mouse</string>
+          <key>CFBundleIconFile</key><string>lan-mouse.icns</string>
+          <key>CFBundlePackageType</key><string>APPL</string>
+          <key>NSHighResolutionCapable</key><true/>
+        </dict>
+        </plist>
+        PLIST
+        # Make icns
+        bash scripts/makeicns.sh || true
+        [ -f res/lan-mouse.icns ] && cp res/lan-mouse.icns "$RES/lan-mouse.icns" || true
+
+    - name: Zip bundle
+      run: |
+        cd "target/release/bundle/osx"
+        zip -r "lan-mouse-macos-intel.zip" "Lan Mouse.app"
+
+    - name: Upload artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: lan-mouse-macos-intel
+        path: target/release/bundle/osx/lan-mouse-macos-intel.zip
