@@ -69,11 +69,12 @@ Custom-built **Lan Mouse** peer-to-peer (bidirectional) mouse & keyboard sharing
 ### Download Latest Version
 
 - **Windows (x64)**: [Download lan-mouse-windows-x86_64.zip](https://github.com/jerrykgm/apps/raw/main/lan-mouse-windows-x86_64.zip)
+- **macOS (Intel / x86_64)**: [Download lan-mouse-macos-intel.zip](https://github.com/jerrykgm/apps/raw/main/lan-mouse-macos-intel.zip)
 - **macOS (Apple Silicon / ARM64)**: [Download lan-mouse-macos-arm64.zip](https://github.com/jerrykgm/apps/raw/main/lan-mouse-macos-arm64.zip)
 
 ### How to Run
 1. **Windows:** Extract `lan-mouse-windows-x86_64.zip`, allow UDP ports `4242` and `4243` in Windows Firewall, and run `lan-mouse.exe`.
-2. **macOS:** Extract `lan-mouse-macos-arm64.zip`, move `Lan Mouse.app` to Applications, and grant **Accessibility** + **Input Monitoring** permissions.
+2. **macOS:** Extract `lan-mouse-macos-intel.zip` (Intel Mac) or `lan-mouse-macos-arm64.zip` (Apple Silicon), move `Lan Mouse.app` to Applications, and grant **Accessibility** + **Input Monitoring** permissions.
 3. Open **Lan Mouse** on both computers on the same LAN — peers appear automatically under **Discovered on LAN**. Click **Left** or **Right** to authorize and connect in one click.
 
 ---
