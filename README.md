@@ -4,15 +4,28 @@ Official public repository for native Android application (`.apk`) binaries.
 
 ---
 
+## 🧠 ReelBreak (Reels Counter, Dynamic Pulse & Blocker)
+
+Privacy-first Android app built in Flutter + Kotlin to track Reels & Shorts live across Instagram, YouTube Shorts, Facebook, and Snapchat with an animated symbol that morphs with your reel count, full Pro limits & Reel Blocker included free, and in-app auto-updates.
+
+### Download Latest Version
+
+- **Latest Version**: `v1.0.0` (Build `1`)
+- **Direct Download Link**: [Download reelbreak.apk](https://github.com/jerrykgm/apps/raw/main/reelbreak.apk)
+- **Versioned Link**: [Download reelbreak-v1.0.0.apk](https://github.com/jerrykgm/apps/raw/main/reelbreak-v1.0.0.apk)
+- **Auto-Update Manifest**: [reelbreak-version.json](https://github.com/jerrykgm/apps/raw/main/reelbreak-version.json)
+
+---
+
 ## ☁️ Vsync (Private Cloud Media Vault & Storage Optimizer)
 
 Unlimited lossless video & photo backup to Private Cloud Vault with 1-tap Free Up Space, safe local deletion, and in-app auto-updates.
 
 ### Download Latest Version
 
-- **Latest Version**: `v2.1.0` (Build `3`)
+- **Latest Version**: `v2.1.1` (Build `4`)
 - **Direct Download Link (64-bit ARM64 — Recommended)**: [Download vsync.apk](https://github.com/jerrykgm/apps/raw/main/vsync.apk)
-- **Versioned Link (ARM64)**: [Download vsync-v2.1.0.apk](https://github.com/jerrykgm/apps/raw/main/vsync-v2.1.0.apk)
+- **Versioned Link (ARM64)**: [Download vsync-v2.1.1.apk](https://github.com/jerrykgm/apps/raw/main/vsync-v2.1.1.apk)
 - **Legacy 32-bit (ARMv7)**: [Download vsync-armeabi-v7a.apk](https://github.com/jerrykgm/apps/raw/main/vsync-armeabi-v7a.apk)
 - **Auto-Update Manifest**: [vsync-version.json](https://github.com/jerrykgm/apps/raw/main/vsync-version.json)
 
