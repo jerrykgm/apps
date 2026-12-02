@@ -23,9 +23,9 @@ Unlimited lossless video & photo backup to Private Cloud Vault with 1-tap Free U
 
 ### Download Latest Version
 
-- **Latest Version**: `v2.1.4` (Build `7`)
+- **Latest Version**: `v2.1.5` (Build `8`)
 - **Direct Download Link (64-bit ARM64 — Recommended)**: [Download vsync.apk](https://github.com/jerrykgm/apps/raw/main/vsync.apk)
-- **Versioned Link (ARM64)**: [Download vsync-v2.1.4.apk](https://github.com/jerrykgm/apps/raw/main/vsync-v2.1.4.apk)
+- **Versioned Link (ARM64)**: [Download vsync-v2.1.5.apk](https://github.com/jerrykgm/apps/raw/main/vsync-v2.1.5.apk)
 - **Legacy 32-bit (ARMv7)**: [Download vsync-armeabi-v7a.apk](https://github.com/jerrykgm/apps/raw/main/vsync-armeabi-v7a.apk)
 - **Auto-Update Manifest**: [vsync-version.json](https://github.com/jerrykgm/apps/raw/main/vsync-version.json)
 
