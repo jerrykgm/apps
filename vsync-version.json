@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "Vsync",
-  "latestVersion": "2.1.1",
-  "latestBuildNumber": 4,
+  "latestVersion": "2.1.2",
+  "latestBuildNumber": 5,
   "minSupportedVersion": "2.1.0",
   "minSupportedBuildNumber": 3,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#vsync",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/vsync.apk",
-  "releaseNotes": "Accurate permission checks and direct tap-to-grant in Settings, full Default Cloud Vault management with a shareable Personal Cloud Vault default (distinct from self-only Saved Messages), and offline Direct Standalone license fallback.",
-  "releasedAt": "2026-12-02T07:00:00.000Z"
+  "releaseNotes": "Eliminates Telegram auto-disconnections: fixes empty-key background logouts, prevents WorkManager/UI TDLib database lock & event-queue collisions, and adds ConnectionState & Doze/resume auto-recovery.",
+  "releasedAt": "2026-12-02T07:35:00.000Z"
 }
