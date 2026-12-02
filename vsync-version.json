@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "Vsync",
-  "latestVersion": "2.1.0",
-  "latestBuildNumber": 3,
+  "latestVersion": "2.1.1",
+  "latestBuildNumber": 4,
   "minSupportedVersion": "2.1.0",
   "minSupportedBuildNumber": 3,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#vsync",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/vsync.apk",
-  "releaseNotes": "Fixed video deletion across On-Device Gallery and Cloud Vault, added native Android Foreground Service for reliable multi-file & background sync, and built-in startup auto-updater.",
-  "releasedAt": "2026-12-02T05:15:00.000Z"
+  "releaseNotes": "Accurate permission checks and direct tap-to-grant in Settings, full Default Cloud Vault management with a shareable Personal Cloud Vault default (distinct from self-only Saved Messages), and offline Direct Standalone license fallback.",
+  "releasedAt": "2026-12-02T07:00:00.000Z"
 }
