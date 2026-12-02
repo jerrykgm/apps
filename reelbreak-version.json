@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "ReelBreak",
-  "latestVersion": "1.0.3",
-  "latestBuildNumber": 4,
+  "latestVersion": "1.0.4",
+  "latestBuildNumber": 5,
   "minSupportedVersion": "1.0.0",
   "minSupportedBuildNumber": 1,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#reelbreak",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/reelbreak.apk",
-  "releaseNotes": "ReelBreak v1.0.3: friendly 3D Brain mascot stages, Threads & YouTube Stories/inline Reels tracking, accurate 1-second active watch-time minutes, and Apple-inspired dark UI.",
-  "releasedAt": "2026-12-02T10:50:00.000Z"
+  "releaseNotes": "ReelBreak v1.0.4: Exercise-to-Earn Reels with live on-device motion rep/step detection, Exercise-First lock plan, guided Plank timer, and direct Exercise Unlock button on the Reels blocker screen.",
+  "releasedAt": "2026-12-02T10:59:00.000Z"
 }
