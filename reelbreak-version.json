@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "ReelBreak",
-  "latestVersion": "1.0.6",
-  "latestBuildNumber": 7,
+  "latestVersion": "1.0.7",
+  "latestBuildNumber": 8,
   "minSupportedVersion": "1.0.0",
   "minSupportedBuildNumber": 1,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#reelbreak",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/reelbreak.apk",
-  "releaseNotes": "ReelBreak v1.0.6: bulged-eye 2D vector brain face & launcher icon, and Binder findAccessibilityNodeInfosByViewId lookup for YouTube Shorts/Stories at depth 17+.",
-  "releasedAt": "2026-12-02T11:25:00.000Z"
+  "releaseNotes": "ReelBreak v1.0.7: Studio Coral (#1) animated 3D Brain with spherical bulged eyes, breathing squash-and-stretch, natural blinking, eye-tracking, and custom launcher icon.",
+  "releasedAt": "2026-12-02T11:36:00.000Z"
 }
