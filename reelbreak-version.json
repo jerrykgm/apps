@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "ReelBreak",
-  "latestVersion": "1.0.10",
-  "latestBuildNumber": 11,
+  "latestVersion": "1.0.11",
+  "latestBuildNumber": 12,
   "minSupportedVersion": "1.0.0",
   "minSupportedBuildNumber": 1,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#reelbreak",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/reelbreak.apk",
-  "releaseNotes": "ReelBreak v1.0.10: Fixed blocker overlay so Home, Recents, Back, and Exit Reels always let you close Instagram/YouTube and switch apps; removed bottom eye shadow on Studio Coral Brain icons.",
-  "releasedAt": "2026-12-02T13:50:00.000Z"
+  "releaseNotes": "ReelBreak v1.0.11: Removed thick under-eye/eyelid borders for clean 3D Studio Coral eyes, and fixed the blocker reload loop with synchronous dismissal, non-focus-stealing window flags, and a 15s Exit Reels Home cooldown.",
+  "releasedAt": "2026-12-02T14:04:00.000Z"
 }
