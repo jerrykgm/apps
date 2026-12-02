@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "ReelBreak",
-  "latestVersion": "1.0.1",
-  "latestBuildNumber": 2,
+  "latestVersion": "1.0.2",
+  "latestBuildNumber": 3,
   "minSupportedVersion": "1.0.0",
   "minSupportedBuildNumber": 1,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#reelbreak",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/reelbreak.apk",
-  "releaseNotes": "ReelBreak v1.0.1: signed with dedicated release certificate, removed REQUEST_INSTALL_PACKAGES to prevent Play Protect flags, added 1-tap Open App Info shortcut for Android 13+ Restricted Settings, and improved overlay/notification permission fallbacks.",
-  "releasedAt": "2026-12-02T08:30:00.000Z"
+  "releaseNotes": "ReelBreak v1.0.2: Apple-inspired dark UI redesign, custom Brain + Eye-strain illustration, clean floating counter (brain + count only), watch-time minutes tracking, auto-pause media during eye breaks, and fixed swipe-only reel counting.",
+  "releasedAt": "2026-12-02T09:26:00.000Z"
 }
