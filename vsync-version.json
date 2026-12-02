@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "Vsync",
-  "latestVersion": "2.1.3",
-  "latestBuildNumber": 6,
+  "latestVersion": "2.1.4",
+  "latestBuildNumber": 7,
   "minSupportedVersion": "2.1.0",
   "minSupportedBuildNumber": 3,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#vsync",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/vsync.apk",
-  "releaseNotes": "Fixes Telegram channel listing/creation (raw TDLib Chat JSON parsing), auto-migrates legacy Saved Messages defaults to a shareable Private Telegram Channel (Personal Cloud Vault), fixes Saved Messages shareability label, and keeps channel delete & auto-reconnect.",
-  "releasedAt": "2026-12-02T08:10:00.000Z"
+  "releaseNotes": "Fixes vault channel deletion & ghost reappearance: executes DeleteChat + LeaveChat + DeleteChatHistory, filters out left/banned/deleted channels from SearchChatsOnServer & GetChats, stops post-delete auto-recreation, and forces server refresh for Cloud Vault videos.",
+  "releasedAt": "2026-12-02T11:55:00.000Z"
 }
