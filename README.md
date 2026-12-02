@@ -10,9 +10,9 @@ Privacy-first Android app built in Flutter + Kotlin to track Reels & Shorts live
 
 ### Download Latest Version
 
-- **Latest Version**: `v1.0.7` (Build `8`)
+- **Latest Version**: `v1.0.8` (Build `9`)
 - **Direct Download Link**: [Download reelbreak.apk](https://github.com/jerrykgm/apps/raw/main/reelbreak.apk)
-- **Versioned Link**: [Download reelbreak-v1.0.7.apk](https://github.com/jerrykgm/apps/raw/main/reelbreak-v1.0.7.apk)
+- **Versioned Link**: [Download reelbreak-v1.0.8.apk](https://github.com/jerrykgm/apps/raw/main/reelbreak-v1.0.8.apk)
 - **Auto-Update Manifest**: [reelbreak-version.json](https://github.com/jerrykgm/apps/raw/main/reelbreak-version.json)
 
 ---

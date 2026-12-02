@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "ReelBreak",
-  "latestVersion": "1.0.7",
-  "latestBuildNumber": 8,
+  "latestVersion": "1.0.8",
+  "latestBuildNumber": 9,
   "minSupportedVersion": "1.0.0",
   "minSupportedBuildNumber": 1,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#reelbreak",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/reelbreak.apk",
-  "releaseNotes": "ReelBreak v1.0.7: Studio Coral (#1) animated 3D Brain with spherical bulged eyes, breathing squash-and-stretch, natural blinking, eye-tracking, and custom launcher icon.",
-  "releasedAt": "2026-12-02T11:36:00.000Z"
+  "releaseNotes": "ReelBreak v1.0.8: Fixed YouTube Shorts/Stories detection & swipe counting, added dramatic 5-stage Studio Coral eye severity (bags, bloodshot veins, heavy lids, furrowed brows, spiral burnout), and hardened cross-app Watch Time + TikTok support.",
+  "releasedAt": "2026-12-02T11:50:00.000Z"
 }
