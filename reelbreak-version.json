@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "ReelBreak",
-  "latestVersion": "1.0.2",
-  "latestBuildNumber": 3,
+  "latestVersion": "1.0.3",
+  "latestBuildNumber": 4,
   "minSupportedVersion": "1.0.0",
   "minSupportedBuildNumber": 1,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#reelbreak",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/reelbreak.apk",
-  "releaseNotes": "ReelBreak v1.0.2: Apple-inspired dark UI redesign, custom Brain + Eye-strain illustration, clean floating counter (brain + count only), watch-time minutes tracking, auto-pause media during eye breaks, and fixed swipe-only reel counting.",
-  "releasedAt": "2026-12-02T09:26:00.000Z"
+  "releaseNotes": "ReelBreak v1.0.3: friendly 3D Brain mascot stages, Threads & YouTube Stories/inline Reels tracking, accurate 1-second active watch-time minutes, and Apple-inspired dark UI.",
+  "releasedAt": "2026-12-02T10:50:00.000Z"
 }
