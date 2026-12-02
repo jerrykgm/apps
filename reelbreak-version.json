@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "ReelBreak",
-  "latestVersion": "1.0.0",
-  "latestBuildNumber": 1,
+  "latestVersion": "1.0.1",
+  "latestBuildNumber": 2,
   "minSupportedVersion": "1.0.0",
   "minSupportedBuildNumber": 1,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#reelbreak",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/reelbreak.apk",
-  "releaseNotes": "Initial ReelBreak v1.0.0 release: live Reels & Shorts counter, dynamic animated watch symbol, full Pro limits & hard Reel Blocker, mindful scroll breaks, home screen widget, and in-app auto-updater.",
-  "releasedAt": "2026-12-02T06:45:00.000Z"
+  "releaseNotes": "ReelBreak v1.0.1: signed with dedicated release certificate, removed REQUEST_INSTALL_PACKAGES to prevent Play Protect flags, added 1-tap Open App Info shortcut for Android 13+ Restricted Settings, and improved overlay/notification permission fallbacks.",
+  "releasedAt": "2026-12-02T08:30:00.000Z"
 }
