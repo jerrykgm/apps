@@ -8,6 +8,6 @@
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#vsync",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/vsync.apk",
-  "releaseNotes": "Eliminates Telegram auto-disconnections: fixes empty-key background logouts, prevents WorkManager/UI TDLib database lock & event-queue collisions, and adds ConnectionState & Doze/resume auto-recovery.",
-  "releasedAt": "2026-12-02T07:35:00.000Z"
+  "releaseNotes": "Eliminates Telegram auto-disconnections (30s keep-alive, SetNetworkType socket recovery on Doze/network switches, WorkManager/UI TDLib isolation, empty-key logout fix), sets Private Telegram Channel as default, and adds channel deduplication & delete channel support.",
+  "releasedAt": "2026-12-02T07:45:00.000Z"
 }
