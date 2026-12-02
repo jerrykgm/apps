@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "ReelBreak",
-  "latestVersion": "1.0.9",
-  "latestBuildNumber": 10,
+  "latestVersion": "1.0.10",
+  "latestBuildNumber": 11,
   "minSupportedVersion": "1.0.0",
   "minSupportedBuildNumber": 1,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#reelbreak",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/reelbreak.apk",
-  "releaseNotes": "ReelBreak v1.0.9: Google-Pay-safe Usage Access Safe Mode (Option A) with no Accessibility required for Watch Time, time-paced clip counting, Brain severity & blocking, plus Optional Exact Swipe Mode with 1-tap Pause for Google Pay (in-app, notification, and Quick Settings tile).",
-  "releasedAt": "2026-12-02T13:33:00.000Z"
+  "releaseNotes": "ReelBreak v1.0.10: Fixed blocker overlay so Home, Recents, Back, and Exit Reels always let you close Instagram/YouTube and switch apps; removed bottom eye shadow on Studio Coral Brain icons.",
+  "releasedAt": "2026-12-02T13:50:00.000Z"
 }
