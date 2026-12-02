@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "ReelBreak",
-  "latestVersion": "1.0.4",
-  "latestBuildNumber": 5,
+  "latestVersion": "1.0.5",
+  "latestBuildNumber": 6,
   "minSupportedVersion": "1.0.0",
   "minSupportedBuildNumber": 1,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#reelbreak",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/reelbreak.apk",
-  "releaseNotes": "ReelBreak v1.0.4: Exercise-to-Earn Reels with live on-device motion rep/step detection, Exercise-First lock plan, guided Plank timer, and direct Exercise Unlock button on the Reels blocker screen.",
-  "releasedAt": "2026-12-02T10:59:00.000Z"
+  "releaseNotes": "ReelBreak v1.0.5: minimal Apple-style 2D vector brain & custom app launcher icon, strict viewport-bounds Reels detection to stop Home-feed overcounting, swipe deduplication, and exact monotonic watch-time tracking.",
+  "releasedAt": "2026-12-02T11:10:00.000Z"
 }
