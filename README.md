@@ -4,6 +4,20 @@ Official public repository for native Android application (`.apk`) binaries.
 
 ---
 
+## ☁️ Vsync (Private Cloud Media Vault & Storage Optimizer)
+
+Unlimited lossless video & photo backup to Private Cloud Vault with 1-tap Free Up Space, safe local deletion, and in-app auto-updates.
+
+### Download Latest Version
+
+- **Latest Version**: `v2.1.0` (Build `3`)
+- **Direct Download Link (64-bit ARM64 — Recommended)**: [Download vsync.apk](https://github.com/jerrykgm/apps/raw/main/vsync.apk)
+- **Versioned Link (ARM64)**: [Download vsync-v2.1.0.apk](https://github.com/jerrykgm/apps/raw/main/vsync-v2.1.0.apk)
+- **Legacy 32-bit (ARMv7)**: [Download vsync-armeabi-v7a.apk](https://github.com/jerrykgm/apps/raw/main/vsync-armeabi-v7a.apk)
+- **Auto-Update Manifest**: [vsync-version.json](https://github.com/jerrykgm/apps/raw/main/vsync-version.json)
+
+---
+
 ## 🛡️ AdBloat Remover (AdShield & Security)
 
 A modern Android debloater, adware scanner, and display fixer built with **Jetpack Compose** and **Material 3**.
