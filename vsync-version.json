@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "Vsync",
-  "latestVersion": "2.1.2",
-  "latestBuildNumber": 5,
+  "latestVersion": "2.1.3",
+  "latestBuildNumber": 6,
   "minSupportedVersion": "2.1.0",
   "minSupportedBuildNumber": 3,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#vsync",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/vsync.apk",
-  "releaseNotes": "Eliminates Telegram auto-disconnections (30s keep-alive, SetNetworkType socket recovery on Doze/network switches, WorkManager/UI TDLib isolation, empty-key logout fix), sets Private Telegram Channel as default, and adds channel deduplication & delete channel support.",
-  "releasedAt": "2026-12-02T07:45:00.000Z"
+  "releaseNotes": "Fixes Telegram channel listing/creation (raw TDLib Chat JSON parsing), auto-migrates legacy Saved Messages defaults to a shareable Private Telegram Channel (Personal Cloud Vault), fixes Saved Messages shareability label, and keeps channel delete & auto-reconnect.",
+  "releasedAt": "2026-12-02T08:10:00.000Z"
 }
