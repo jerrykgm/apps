@@ -59,9 +59,9 @@ Official native Dookanwale Android app binaries.
 
 ### Download Latest Version
 
-- **Latest Version**: `v1.0.8`
+- **Latest Version**: `v1.0.12`
 - **Direct Download Link**: [Download dookanwale.apk](https://github.com/jerrykgm/apps/raw/main/dookanwale.apk)
-- **Versioned Link**: [Download dookanwale-v1.0.8.apk](https://github.com/jerrykgm/apps/raw/main/dookanwale-v1.0.8.apk)
+- **Versioned Link**: [Download dookanwale-v1.0.12.apk](https://github.com/jerrykgm/apps/raw/main/dookanwale-v1.0.12.apk)
 - **Previous Releases**: 
   - [Download dookanwale-v1.0.7.apk](https://github.com/jerrykgm/apps/raw/main/dookanwale-v1.0.7.apk)
   - [Download dookanwale-v1.0.6.apk](https://github.com/jerrykgm/apps/raw/main/dookanwale-v1.0.6.apk)
