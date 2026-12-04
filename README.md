@@ -4,16 +4,16 @@ Official public repository for native Android application (`.apk`) binaries.
 
 ---
 
-## 🧠 ReelBreak (Reels Counter, Dynamic Pulse & Blocker)
+## 🧠 BrainBro (Reels Counter, Dynamic Pulse & Blocker)
 
 Privacy-first Android app built in Flutter + Kotlin to track Reels & Shorts live across Instagram, YouTube Shorts, Facebook, and Snapchat with an animated symbol that morphs with your reel count, full Pro limits & Reel Blocker included free, and in-app auto-updates.
 
 ### Download Latest Version
 
-- **Latest Version**: `v1.0.11` (Build `12`)
-- **Direct Download Link**: [Download reelbreak.apk](https://github.com/jerrykgm/apps/raw/main/reelbreak.apk)
-- **Versioned Link**: [Download reelbreak-v1.0.11.apk](https://github.com/jerrykgm/apps/raw/main/reelbreak-v1.0.11.apk)
-- **Auto-Update Manifest**: [reelbreak-version.json](https://github.com/jerrykgm/apps/raw/main/reelbreak-version.json)
+- **Latest Version**: `v1.0.12` (Build `13`)
+- **Direct Download Link**: [Download brainbro.apk](https://github.com/jerrykgm/apps/raw/main/brainbro.apk)
+- **Versioned Link**: [Download brainbro-v1.0.12.apk](https://github.com/jerrykgm/apps/raw/main/brainbro-v1.0.12.apk)
+- **Auto-Update Manifest**: [brainbro-version.json](https://github.com/jerrykgm/apps/raw/main/brainbro-version.json)
 
 ---
 

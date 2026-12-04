@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "appName": "BrainBro",
+  "latestVersion": "1.0.12",
+  "latestBuildNumber": 13,
+  "minSupportedVersion": "1.0.0",
+  "minSupportedBuildNumber": 1,
+  "mandatory": false,
+  "downloadUrl": "https://github.com/jerrykgm/apps#brainbro",
+  "apkUrl": "https://github.com/jerrykgm/apps/raw/main/brainbro.apk",
+  "releaseNotes": "Renamed from ReelBreak to BrainBro across the app, launcher icon, home-screen widget, notifications, Accessibility Service label, share prompts, and auto-updater manifest.",
+  "releasedAt": "2026-12-04T05:04:00.000Z"
+}
