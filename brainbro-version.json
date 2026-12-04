@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "BrainBro",
-  "latestVersion": "1.0.15",
-  "latestBuildNumber": 16,
+  "latestVersion": "1.0.16",
+  "latestBuildNumber": 17,
   "minSupportedVersion": "1.0.0",
   "minSupportedBuildNumber": 1,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#brainbro",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/brainbro.apk",
-  "releaseNotes": "v1.0.15: live-inspected Instagram Reels (filters swipeable_nav & Home feed, reads clips_author_username & caption) and YouTube Shorts (tracks footer title/audio metadata) accuracy fixes, generic 'short videos' block prompt without app names, concise 'BrainBro' Accessibility name, deduplicated TikTok in Limits, Threads @ badge, anti-shake workout checks, and Apple HIG UI.",
-  "releasedAt": "2026-12-04T10:10:00.000Z"
+  "releaseNotes": "v1.0.16: removes physical exercise sensors completely and introduces the Learn Hub — Business & Startups, Marketing & Growth, IT & Software, Career Skills, Personal Finance, Language Word Builder (Arabic, Hindi, Tamil, English with spaced repetition), and Math/Memory/Focus drills. Also removes Threads tracking.",
+  "releasedAt": "2026-12-04T10:56:00.000Z"
 }
