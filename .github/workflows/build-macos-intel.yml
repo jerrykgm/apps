@@ -64,3 +64,4 @@ jobs:
       with:
         name: lan-mouse-macos-intel
         path: target/release/bundle/osx/lan-mouse-macos-intel.zip
+# build 710bb06
