@@ -10,9 +10,9 @@ Privacy-first Android app built in Flutter + Kotlin to track Reels & Shorts live
 
 ### Download Latest Version
 
-- **Latest Version**: `v1.0.13` (Build `14`)
+- **Latest Version**: `v1.0.15` (Build `16`)
 - **Direct Download Link**: [Download brainbro.apk](https://github.com/jerrykgm/apps/raw/main/brainbro.apk)
-- **Versioned Link**: [Download brainbro-v1.0.13.apk](https://github.com/jerrykgm/apps/raw/main/brainbro-v1.0.13.apk)
+- **Versioned Link**: [Download brainbro-v1.0.15.apk](https://github.com/jerrykgm/apps/raw/main/brainbro-v1.0.15.apk)
 - **Auto-Update Manifest**: [brainbro-version.json](https://github.com/jerrykgm/apps/raw/main/brainbro-version.json)
 
 ---

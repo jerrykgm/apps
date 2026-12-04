@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "BrainBro",
-  "latestVersion": "1.0.13",
-  "latestBuildNumber": 14,
+  "latestVersion": "1.0.15",
+  "latestBuildNumber": 16,
   "minSupportedVersion": "1.0.0",
   "minSupportedBuildNumber": 1,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#brainbro",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/brainbro.apk",
-  "releaseNotes": "Fixes reel counting accuracy (stops YouTube auto-loop & comment drawer overcounting, ignores hidden views), adds multi-axis anti-shake exercise validation + floor proximity push-ups, exits YouTube Shorts completely instead of just minimizing, and redesigns the UI using Apple iOS HIG / Cupertino components.",
-  "releasedAt": "2026-12-04T08:21:00.000Z"
+  "releaseNotes": "v1.0.15: live-inspected Instagram Reels (filters swipeable_nav & Home feed, reads clips_author_username & caption) and YouTube Shorts (tracks footer title/audio metadata) accuracy fixes, generic 'short videos' block prompt without app names, concise 'BrainBro' Accessibility name, deduplicated TikTok in Limits, Threads @ badge, anti-shake workout checks, and Apple HIG UI.",
+  "releasedAt": "2026-12-04T10:10:00.000Z"
 }
