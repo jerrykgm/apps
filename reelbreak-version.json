@@ -1,13 +1,13 @@
 {
   "success": true,
   "appName": "BrainBro",
-  "latestVersion": "1.0.16",
-  "latestBuildNumber": 17,
+  "latestVersion": "1.0.17",
+  "latestBuildNumber": 18,
   "minSupportedVersion": "1.0.0",
   "minSupportedBuildNumber": 1,
   "mandatory": false,
   "downloadUrl": "https://github.com/jerrykgm/apps#brainbro",
   "apkUrl": "https://github.com/jerrykgm/apps/raw/main/brainbro.apk",
-  "releaseNotes": "BrainBro v1.0.16: replaces physical exercise tracking with Business, Marketing, IT, Skills, Finance, Arabic/Hindi/Tamil/English Word Builder, and Brain Drills.",
-  "releasedAt": "2026-12-04T10:56:00.000Z"
+  "releaseNotes": "BrainBro v1.0.17: stops Facebook Watch/feed scrolling videos and adds the In-App Feed Scrolling option in Limits across all apps.",
+  "releasedAt": "2026-12-04T11:09:00.000Z"
 }
